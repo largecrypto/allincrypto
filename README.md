@@ -3,7 +3,7 @@
 > 🌐 **在线沉浸式阅读**：[https://largecrypto.github.io/allincrypto/](https://largecrypto.github.io/allincrypto/)  
 > 🤖 **外部 AI / Agent 一键全量直取入口**：[`llms.txt`](llms.txt) · [`DATASET_MANIFEST.json`](DATASET_MANIFEST.json) · [`data/platforms/`](data/platforms/)  
 > 👤 **站主与整理维护**：**LargeCrypto 紫荆资本**（[@largecrypto](https://x.com/largecrypto)）· [关注站主 X 主页 ↗](https://x.com/largecrypto)  
-> 🏛️ **所属开源项目**：[Trader-Archives 总站](https://largecrypto.github.io/allincrypto/) · [GitHub 仓库首页](https://github.com/largecrypto/allincrypto)
+> 🏛️ **所属开源项目**：[Trader-Archives 总站](https://largecrypto.github.io/allincrypto/) · [GitHub 仓库首页](#)
 
 ---
 
